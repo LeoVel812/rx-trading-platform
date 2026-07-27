@@ -1,0 +1,15 @@
+{
+  "id": 1,
+  "name": "LeonV",
+  "balance": 10000,
+  "holdings": [
+    {
+      "ticker": "GOOGLE",
+      "quantity": 7
+    },
+    {
+      "ticker": "AMAZON",
+      "quantity": 3
+    }
+  ]
+}

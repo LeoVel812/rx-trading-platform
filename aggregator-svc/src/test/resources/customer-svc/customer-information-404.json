@@ -1,0 +1,7 @@
+{
+  "detail": "Customer [id=2] not found",
+  "instance": "/rx/customers-portfolio/2",
+  "status": 404,
+  "title": "Customer Not Found",
+  "type": "http://leovel.mx/problems/customer-not-found"
+}

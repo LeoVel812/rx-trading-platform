@@ -1,0 +1,9 @@
+{
+  "customerId": 1,
+  "ticker": "GOOGLE",
+  "price": 140,
+  "quantity": 2,
+  "action": "BUY",
+  "totalPrice": 280,
+  "balance": 9720
+}
