@@ -1,0 +1,8 @@
+services:
+  stock-svc:
+    build: .
+    image: stock-svc
+    container_name: stock-svc
+    # this img is set to 7070
+    ports:
+      - "7070:7070"
